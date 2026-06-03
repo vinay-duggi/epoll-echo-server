@@ -22,8 +22,8 @@ Unlike traditional blocking servers, this architecture routes all network I/O th
  Client 3 ─→ [Thread 3 (Blocked)]       Client 3 ─┘       (Kernel)        (Non-Blocking)
 ```
 ## Build and Run
-Prerequisites
-GCC or Clang
+Prerequisites \
+GCC or Clang \
 Linux environment (Kernel 2.5.44+ required for epoll)
 
 ## Running the Server
